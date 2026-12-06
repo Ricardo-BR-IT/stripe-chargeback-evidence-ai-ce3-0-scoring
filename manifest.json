@@ -1,0 +1,28 @@
+{
+  "slug": "stripe-chargeback-evidence-ai-ce3-0-scoring",
+  "name": "Stripe Chargeback Evidence AI & CE3.0 Scoring Engine",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • FinOps Risk & Fraud Mitigation",
+  "pitch_summary": "Automates the collection of Stripe transaction metadata and customer interaction logs to generate high-win-rate CE3.0 evidence bundles, reducing chargeback loss by up to 40% through predictive win-probability scoring.",
+  "price_display": "$199/mo",
+  "actions": [
+    "analyze_dispute_risk",
+    "generate_ce3_evidence_bundle",
+    "sync_evidence_to_stripe_dispute"
+  ],
+  "sample_payload": {
+    "dispute_id": "dp_1QxY2z3A4b5C6d7E8f9G0h1I",
+    "evidence_score_threshold": 0.85,
+    "include_ip_geolocation": true,
+    "include_device_fingerprint": true,
+    "customer_support_ticket_id": "TKT-99283",
+    "auto_submit_on_win_probability_gt": 0.92
+  },
+  "scopes": [
+    "disputes_read",
+    "disputes_write",
+    "charges_read",
+    "customers_read"
+  ],
+  "payment_url": "https://buy.stripe.com/28E9AVdAtbSqggI7k79N046"
+}
